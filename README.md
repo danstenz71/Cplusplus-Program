@@ -128,3 +128,24 @@ Throughout this project, I learned new ways to organize code using classes, func
 ### 3. How can computer science help me in reaching my goals?
 
 This project gave me a better understanding of computational graphics, visualization, and how software can be used to create interactive environments. These skills can help me in future educational projects by improving my programming and problem-solving abilities. Professionally, my goal is to move into IT security within my current company. While 3D graphics may not directly relate to every aspect of cybersecurity, the programming experience, attention to detail, troubleshooting, and logical thinking I developed are skills that apply to many areas of computer science. This project also helped me become more comfortable learning new technologies and working through challenging problems.
+
+# CS 370 – Module Eight Journal
+## Pirate Intelligent Agent
+
+### Project Overview: What Work Did I Complete?
+
+For this project, I developed an intelligent agent that learned how to navigate a maze and find hidden treasure using reinforcement learning. The starter code provided the maze environment, game experience functionality, neural network structure, and basic agent framework. My primary responsibility was completing the `qtrain()` function in the `TreasureHuntGame.ipynb` notebook.
+
+I implemented the deep Q-learning training process, including exploration and exploitation, experience replay, neural network training, and target network updates. I also worked with the training parameters to improve the agent's performance. My final implementation achieved a 100% win rate at epoch 174, demonstrating that the agent successfully learned how to navigate the maze and reach the treasure.
+
+### What Do Computer Scientists Do and Why Does It Matter?
+
+Computer scientists solve problems by developing software, designing systems, and using technology to make processes more efficient. Their work impacts nearly every industry, including healthcare, education, business, manufacturing, and security. This course demonstrated how artificial intelligence can be used to solve problems by allowing computers to learn from experience rather than relying entirely on programmed instructions.
+
+### How Do I Approach a Problem as a Computer Scientist?
+
+I approach problems by first understanding what needs to be accomplished and breaking the problem into smaller steps. I then identify the tools and resources needed, develop a solution, and test it to determine what works and what needs improvement. This project helped me understand the importance of testing, troubleshooting, and adjusting training parameters to improve results. It also showed me that solving a problem often requires patience and multiple attempts before reaching the desired outcome.
+
+### What Are My Ethical Responsibilities to the End User and the Organization?
+
+Computer scientists have a responsibility to develop software that is reliable, secure, and fair. When working with artificial intelligence, it is especially important to consider the data used to train models and how decisions made by those models could affect people. Developers should protect personal information, minimize bias, test their systems for accuracy, and be transparent about their limitations. They should also make sure that technology is being used responsibly and benefits both the organization and the people using it.
