@@ -114,3 +114,17 @@ When approaching a problem as a computer scientist, I start by understanding the
 The Importance of Computer Science
 
 Computer scientists solve problems by designing software and systems that help people work more efficiently with information. Their work matters because organizations rely on accurate data and useful applications to make decisions. The dashboard I developed for Grazioso Salvare provides a way to view and filter animal shelter records instead of requiring users to search through database documents manually. This could help the organization identify animals that meet particular rescue requirements and make the information easier to understand. Projects like this demonstrate how software can turn raw data into a practical tool that supports an organization's goals.
+
+## CS 330 Portfolio Reflection
+
+### 1. How do I approach designing software?
+
+My approach to designing software is to start by understanding the requirements and breaking the project into smaller parts. During this project, I improved my ability to plan and organize a 3D scene by deciding which objects, shapes, textures, and lighting would work together. I followed the project milestones to build my scene step by step, starting with basic shapes and gradually adding textures, camera controls, and lighting. This approach helped me avoid becoming overwhelmed and made it easier to identify problems. I can apply the same planning process to future projects by setting smaller goals and making sure each part works before moving on.
+
+### 2. How do I approach developing programs?
+
+Throughout this project, I learned new ways to organize code using classes, functions, and reusable components. I worked with OpenGL, C++, and shaders to create objects and apply textures and lighting. Iteration was an important part of the development process. I frequently tested my changes, identified problems, and made adjustments until the scene looked and worked as expected. My approach to programming has improved because I now understand the importance of building and testing smaller sections rather than trying to complete everything at once. Each milestone helped me build on what I had already completed and gave me more confidence working with unfamiliar code.
+
+### 3. How can computer science help me in reaching my goals?
+
+This project gave me a better understanding of computational graphics, visualization, and how software can be used to create interactive environments. These skills can help me in future educational projects by improving my programming and problem-solving abilities. Professionally, my goal is to move into IT security within my current company. While 3D graphics may not directly relate to every aspect of cybersecurity, the programming experience, attention to detail, troubleshooting, and logical thinking I developed are skills that apply to many areas of computer science. This project also helped me become more comfortable learning new technologies and working through challenging problems.
